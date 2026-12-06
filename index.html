@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" id="theme-color" content="#f5fbff">
+  <meta name="description" content="A student-focused concept for finding drinking-water refill points around campus.">
+  <title>Campus Refill — Find water. Skip plastic.</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="#home" aria-label="Campus Refill home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none"><path d="M16 3.5C12.2 9.1 7.8 13.3 7.8 19.1a8.2 8.2 0 0 0 16.4 0C24.2 13.3 19.8 9.1 16 3.5Z" fill="currentColor"/><path d="M12.1 19.6c.2 2.4 1.7 3.8 3.9 4.2" stroke="white" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand-name">campus<span>refill</span></span>
+      </a>
+
+      <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
+        <a class="nav-link is-active" href="#home">Home</a>
+        <a class="nav-link" href="#stations">Find refill points</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <a class="nav-cta" href="#stations">Find a station <span aria-hidden="true">↗</span></a>
+      </nav>
+
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+        <svg class="theme-icon icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.6 8.6 0 1 0 20.2 15.4Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <svg class="theme-icon icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </button>
+
+      <div class="profile-wrap">
+        <button class="profile-toggle" id="profile-toggle" type="button" aria-label="Open student profile" aria-expanded="false" aria-haspopup="dialog" aria-controls="profile-panel">
+          <span class="profile-avatar" aria-hidden="true">S</span>
+        </button>
+        <section class="profile-panel" id="profile-panel" role="dialog" aria-labelledby="profile-title" hidden>
+          <div class="profile-heading">
+            <span class="profile-avatar profile-avatar-large" aria-hidden="true">S</span>
+            <span><strong id="profile-title">Student profile</strong><small>Guest · Prototype</small></span>
+          </div>
+          <div class="profile-saved-summary">
+            <span>Saved refill spots</span>
+            <strong id="profile-saved-count">0</strong>
+          </div>
+          <button class="profile-action" id="profile-saved-link" type="button">View saved spots <span aria-hidden="true">→</span></button>
+          <p class="profile-note">No sign-in needed. Saved spots stay on this device.</p>
+        </section>
+      </div>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section-shell" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> A little refill goes a long way</span>
+        <h1 id="hero-title">Refill Your Bottle.<br><span>Reduce Plastic Waste.</span></h1>
+        <p class="hero-description">Find nearby drinking-water refill stations across your campus, and make your next refill part of the routine.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#stations">Find refill points <span aria-hidden="true">→</span></a>
+          <a class="button button-secondary" href="#campus-map"><span class="play-icon" aria-hidden="true">↗</span> Explore campus</a>
+        </div>
+        <div class="hero-note">
+          <span class="note-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3.5 5 6.4v5.1c0 4.4 3 7.5 7 9 4-1.5 7-4.6 7-9V6.4l-7-2.9Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span>Student-friendly. Bottle-ready. <strong>Plastic-conscious.</strong></span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-image-wrap">
+          <img class="hero-image" src="assets/campus-walkway.png" alt="Campus refill station on a university walkway" fetchpriority="high">
+          <div class="image-caption">
+            <span class="caption-icon" aria-hidden="true">⌖</span>
+            <span><strong>A refill stop, right on your route</strong><small>Illustrative campus scene</small></span>
+          </div>
+          <div class="image-badge"><span aria-hidden="true">✳</span> Bring your bottle</div>
+        </div>
+        <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+        <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+      </div>
+      <div class="hero-bottom-line" aria-hidden="true"></div>
+    </section>
+
+    <section class="intro-strip" aria-label="About the project">
+      <div class="strip-inner">
+        <span class="strip-item"><span class="strip-icon">⌕</span> Find a refill nearby</span>
+        <span class="strip-divider" aria-hidden="true"></span>
+        <span class="strip-item"><span class="strip-icon">↗</span> Get back to your day</span>
+        <span class="strip-divider" aria-hidden="true"></span>
+        <span class="strip-item"><span class="strip-icon">♡</span> Reuse, again and again</span>
+        <span class="strip-label">A campus sustainability concept</span>
+      </div>
+    </section>
+
+    <section class="directory section-shell section-space" id="stations" aria-labelledby="stations-title">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">Your next refill is closer than you think</span>
+          <h2 id="stations-title">Find your refill spot<span class="heading-period">.</span></h2>
+          <p>Search the directory for a convenient stop between classes.</p>
+        </div>
+        <span class="demo-pill"><span aria-hidden="true">✳</span> Sample data · Not verified</span>
+      </div>
+
+      <div class="directory-tools">
+        <label class="search-box" for="station-search">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.2 4.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <input id="station-search" type="search" placeholder="Search a building, block or landmark…" autocomplete="off">
+          <kbd>Ctrl K</kbd>
+        </label>
+        <div class="filter-list" role="group" aria-label="Filter refill points by area">
+          <button class="filter-chip is-selected" type="button" data-category="all" aria-pressed="true">All areas</button>
+          <button class="filter-chip" type="button" data-category="academic" aria-pressed="false">Academic blocks</button>
+          <button class="filter-chip" type="button" data-category="hostel" aria-pressed="false">Hostels</button>
+          <button class="filter-chip" type="button" data-category="library" aria-pressed="false">Library</button>
+          <button class="filter-chip" type="button" data-category="other" aria-pressed="false">Other areas</button>
+          <button class="filter-chip saved-filter" type="button" data-category="saved" aria-pressed="false">Saved <span class="filter-count" id="saved-count">0</span></button>
+        </div>
+      </div>
+
+      <div class="results-summary"><span id="results-count" aria-live="polite"></span><span>Sample locations only · Saved spots stay on this device.</span></div>
+      <div class="station-grid" id="station-grid" aria-live="polite"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <span aria-hidden="true">⌕</span>
+        <h3 id="empty-title">No matching refill spots</h3>
+        <p id="empty-description">Try a different search or choose another area.</p>
+        <button class="text-button" type="button" id="clear-search">Clear filters <span aria-hidden="true">→</span></button>
+      </div>
+    </section>
+
+    <section class="map-section" id="campus-map" aria-labelledby="map-title">
+      <div class="section-shell map-layout">
+        <div class="map-intro">
+          <span class="section-kicker">A simple way to find your way</span>
+          <h2 id="map-title">A campus map,<br><span>made for refills.</span></h2>
+          <p>Tap a blue drop to explore a sample refill point. This visual map is illustrative only—not a real campus map or verified location guide.</p>
+          <div class="map-legend"><span class="legend-marker" aria-hidden="true"></span><span>Sample refill point</span><span class="legend-line" aria-hidden="true"></span><span>Illustrative paths</span></div>
+          <div class="map-selected-card" id="map-selected" aria-live="polite"></div>
+        </div>
+
+        <div class="map-board">
+          <div class="map-topline"><span><span class="map-status-dot"></span> CAMPUS WALKING MAP</span><span>ILLUSTRATIVE · NOT TO SCALE</span></div>
+          <div class="campus-illustration" id="campus-illustration" aria-label="Illustrative campus map with clickable sample refill points">
+            <div class="map-lawn lawn-one"></div>
+            <div class="map-lawn lawn-two"></div>
+            <div class="map-lawn lawn-three"></div>
+            <div class="map-path path-horizontal"></div>
+            <div class="map-path path-vertical"></div>
+            <div class="map-path path-diagonal"></div>
+            <div class="map-building building-a"><span class="building-symbol">▥</span><span>ACADEMIC<br>BLOCK</span></div>
+            <div class="map-building building-b"><span class="building-symbol">▤</span><span>CENTRAL<br>LIBRARY</span></div>
+            <div class="map-building building-c"><span class="building-symbol">▥</span><span>RESIDENCE<br>HALL</span></div>
+            <div class="map-building building-d"><span class="building-symbol">▧</span><span>STUDENT<br>COMMONS</span></div>
+            <span class="map-compass" aria-hidden="true">N <span>↑</span></span>
+            <span class="map-scale" aria-hidden="true"></span>
+            <div class="map-markers" id="map-markers"></div>
+            <span class="map-label map-label-a">COURTYARD</span>
+            <span class="map-label map-label-b">CAMPUS GREEN</span>
+          </div>
+          <div class="map-footnote"><span aria-hidden="true">ⓘ</span> Buildings and marker positions are fictional placeholders for this prototype.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section section-shell section-space" id="about" aria-labelledby="about-title">
+      <div class="about-heading">
+        <span class="section-kicker">A small habit. A lighter footprint.</span>
+        <h2 id="about-title">Refill more. <span>Carry less.</span></h2>
+        <p>Campus Refill is a student-focused concept designed to make drinking-water refill points easier to find and encourage reusable water bottles on campus.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-icon icon-blue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4.2 4.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+          <span class="feature-number">01</span>
+          <h3>Easy location search</h3>
+          <p>Look up a building, block or familiar campus landmark.</p>
+          <span class="feature-arrow" aria-hidden="true">↗</span>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon icon-green" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2.8c-2.8 4.3-7.5 8-7.5 12.6a7.5 7.5 0 0 0 15 0c0-4.6-4.7-8.3-7.5-12.6Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8.8 15.2c.2 1.8 1.4 3 3.2 3.3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+          <span class="feature-number">02</span>
+          <h3>Convenient water refilling</h3>
+          <p>Find a handy stop that fits into your campus day.</p>
+          <span class="feature-arrow" aria-hidden="true">↗</span>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon icon-yellow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M6.5 4.5h11l1 16h-13l1-16Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 4.5V3h6v1.5M9 10h6M9 14h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+          <span class="feature-number">03</span>
+          <h3>Reduce plastic bottle waste</h3>
+          <p>Bring your reusable bottle and skip a single-use one.</p>
+          <span class="feature-arrow" aria-hidden="true">↗</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="section-shell contact-layout">
+        <div class="contact-copy">
+          <span class="section-kicker">Have an idea or a question?</span>
+          <h2 id="contact-title">Let’s make campus<br><span>refill-ready.</span></h2>
+          <p>Share feedback about this academic concept. This demo form stays in your browser and does not send or store your message.</p>
+          <div class="contact-decoration" aria-hidden="true">
+            <span class="decoration-drop drop-a"></span><span class="decoration-drop drop-b"></span><span class="decoration-drop drop-c"></span>
+            <span class="decoration-ring ring-a"></span><span class="decoration-ring ring-b"></span>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <div class="form-heading"><span class="form-icon" aria-hidden="true">✳</span><span><strong>Send us a note</strong><small>All fields are required</small></span></div>
+          <label for="student-name">Student name</label>
+          <input id="student-name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
+          <label for="student-email">Email address</label>
+          <input id="student-email" name="email" type="email" placeholder="you@university.edu" autocomplete="email" required>
+          <label for="student-message">Message</label>
+          <textarea id="student-message" name="message" rows="3" placeholder="What’s on your mind?" required></textarea>
+          <button class="button button-primary form-submit" type="submit">Submit message <span aria-hidden="true">→</span></button>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-shell footer-inner">
+      <a class="brand footer-brand" href="#home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 3.5C12.2 9.1 7.8 13.3 7.8 19.1a8.2 8.2 0 0 0 16.4 0C24.2 13.3 19.8 9.1 16 3.5Z" fill="currentColor"/><path d="M12.1 19.6c.2 2.4 1.7 3.8 3.9 4.2" stroke="white" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+        <span class="brand-name">campus<span>refill</span></span>
+      </a>
+      <p>Designed for students. Imagined for a more reusable campus.</p>
+      <a class="back-top" href="#home">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+    <div class="section-shell footer-bottom"><span>© 2026 Campus Refill · Academic prototype</span><span>Sample content only — not official campus information.</span></div>
+  </footer>
+
+  <dialog class="station-dialog" id="station-dialog" aria-labelledby="dialog-name">
+    <button class="dialog-close" type="button" aria-label="Close station details">×</button>
+    <span class="dialog-kicker">DEMONSTRATION DATA · NOT VERIFIED</span>
+    <span class="dialog-drop" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 3.5C12.2 9.1 7.8 13.3 7.8 19.1a8.2 8.2 0 0 0 16.4 0C24.2 13.3 19.8 9.1 16 3.5Z" fill="currentColor"/><path d="M12.1 19.6c.2 2.4 1.7 3.8 3.9 4.2" stroke="white" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+    <h2 id="dialog-name"></h2>
+    <p class="dialog-building" id="dialog-building"></p>
+    <div class="dialog-detail-grid">
+      <div><span>Floor</span><strong id="dialog-floor"></strong></div>
+      <div><span>Nearby landmark</span><strong id="dialog-landmark"></strong></div>
+      <div><span>Demo availability</span><strong id="dialog-availability"></strong></div>
+    </div>
+    <p class="dialog-description" id="dialog-description"></p>
+    <span class="dialog-disclaimer">Sample information for an academic prototype. Verify all real station details with your campus.</span>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <noscript><p class="noscript-note">Please enable JavaScript to search and explore the demonstration station data.</p></noscript>
+</body>
+</html>
